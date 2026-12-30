@@ -34,7 +34,7 @@ h2{font-size:clamp(30px,9vw,68px)}.t p{font-size:clamp(18px,4.8vw,30px);line-hei
 .a:after{background:linear-gradient(0deg,#062a30ee,#062a30a6 30%,transparent 52%)}.b:after{background:linear-gradient(180deg,#062a30d9,#062a3080 28%,transparent 44%)}}
 h1{top:max(1vh,env(safe-area-inset-top));font-size:clamp(22px,4.4vh,50px);line-height:1.4}
 .f{inset:8.5vh 0 1.2vh;gap:1vh}.f img{max-width:97vw;max-height:calc(100vh - 17vh);max-height:calc(100dvh - 17vh)}
-@media(max-aspect-ratio:1/1){.f{inset:84px 0 76px}.f img{width:96vw;max-width:none;height:calc(100dvh - 84px - 76px - 76px);max-height:145vw;object-fit:cover;object-position:56% 50%}}
+@media(max-aspect-ratio:1/1){.f{inset:84px 0 76px}.f img{max-width:97vw;max-height:calc(100dvh - 84px - 76px - 76px)}}
 canvas{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
 #go{position:fixed;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;gap:28px;text-align:center;padding:24px;border:0;width:100%;color:#fff;font:inherit;cursor:pointer;background:radial-gradient(circle,#0a4a50b3,#04262bee);transition:opacity .9s,visibility .9s}
 #go.off{opacity:0;visibility:hidden}
@@ -48,26 +48,26 @@ button:focus-visible{outline:3px solid #fff3b8;outline-offset:3px}
 .mute .w{display:none}
 @media(prefers-reduced-motion:reduce){.s.on img{animation:none}#go span{animation:none}.f{transition:none}}
 </style></head><body>
-<div class="bg on" style="background-image:url(kiwi1.jpg)"></div><div class="bg" style="background-image:url(kiwi2.jpg)"></div>
+<div class="bg on" style="background-image:url(kiwi1.jpg)"></div>
 <h1>Mừng sinh nhật bé Kiwi 5 tuổi</h1>
 <main>
 <figure class="f"><img src="anh01.jpg" width="1600" height="1067" alt="Ảnh bé Kiwi 1"><figcaption>Chúc mừng sinh nhật bé Kiwi!</figcaption></figure>
 <figure class="f"><img src="anh02.jpg" width="1066" height="1600" alt="Ảnh bé Kiwi 2"><figcaption>Nàng tiên nhỏ tròn 5 tuổi rồi</figcaption></figure>
 <figure class="f"><img src="anh03.jpg" width="1066" height="1600" alt="Ảnh bé Kiwi 3"><figcaption>Cười thật tươi nhé con</figcaption></figure>
 <figure class="f"><img src="anh04.jpg" width="1066" height="1600" alt="Ảnh bé Kiwi 4"><figcaption>Chúc con luôn tìm thấy ánh sáng cho riêng mình</figcaption></figure>
-<figure class="f"><img src="anh05.jpg" width="1082" height="587" alt="Ảnh bé Kiwi 5"><figcaption>Lặn xuống đại dương cổ tích</figcaption></figure>
-<figure class="f"><img src="anh06.jpg" width="1391" height="901" alt="Ảnh bé Kiwi 6"><figcaption>Nàng tiên cá đang nghĩ gì thế?</figcaption></figure>
-<figure class="f"><img src="anh07.jpg" width="1600" height="1332" alt="Ảnh bé Kiwi 7"><figcaption>Suỵt, vỏ ốc đang kể chuyện</figcaption></figure>
-<figure class="f"><img src="anh08.jpg" width="1600" height="1440" alt="Ảnh bé Kiwi 8"><figcaption>Nghe thấy tiếng sóng hát không con?</figcaption></figure>
-<figure class="f"><img src="anh09.jpg" width="1600" height="1428" alt="Ảnh bé Kiwi 9"><figcaption>Biển hát mừng sinh nhật Kiwi đấy!</figcaption></figure>
+<figure class="f"><img src="anh05.jpg?v=3" width="1600" height="1066" alt="Ảnh bé Kiwi 5"><figcaption>Lặn xuống đại dương cổ tích</figcaption></figure>
+<figure class="f"><img src="anh06.jpg?v=3" width="1600" height="1066" alt="Ảnh bé Kiwi 6"><figcaption>Nàng tiên cá đang nghĩ gì thế?</figcaption></figure>
+<figure class="f"><img src="anh07.jpg?v=3" width="1600" height="1488" alt="Ảnh bé Kiwi 7"><figcaption>Suỵt, vỏ ốc đang kể chuyện</figcaption></figure>
+<figure class="f"><img src="anh08.jpg?v=3" width="1557" height="1600" alt="Ảnh bé Kiwi 8"><figcaption>Nghe thấy tiếng sóng hát không con?</figcaption></figure>
+<figure class="f"><img src="anh09.jpg?v=3" width="1581" height="1600" alt="Ảnh bé Kiwi 9"><figcaption>Biển hát mừng sinh nhật Kiwi đấy!</figcaption></figure>
 <figure class="f"><img src="anh10.jpg" width="1067" height="1600" alt="Ảnh bé Kiwi 10"><figcaption>Nhắm mắt lại và ước một điều</figcaption></figure>
 <figure class="f"><img src="anh11.jpg" width="1600" height="1066" alt="Ảnh bé Kiwi 11"><figcaption>Thổi nến nào! Cả nhà yêu con</figcaption></figure>
 </main>
 <div id="wish">
 <section class="s a"><img src="kiwi1.jpg" alt=""><div class="t"><h2>Chúc mừng sinh nhật bé Kiwi!</h2><p>Hôm nay nàng tiên nhỏ tròn 5 tuổi.</p></div></section>
-<section class="s b"><img src="kiwi2.jpg" alt=""><div class="t"><h2>Nhắm mắt lại và ước nhé</h2><p>Mong mọi điều ước trong trẻo của con đều thành sự thật.</p></div></section>
+<section class="s a"><img src="kiwi1.jpg" alt=""><div class="t"><h2>Ước một điều thật đẹp nhé</h2><p>Mong mọi điều ước trong trẻo của con đều thành sự thật.</p></div></section>
 <section class="s a"><img src="kiwi1.jpg" alt=""><div class="t"><h2>Năm tuổi thật rạng rỡ</h2><p>Chúc con luôn khỏe mạnh, hay cười, ham khám phá và ngủ thật ngon mỗi tối.</p></div></section>
-<section class="s b"><img src="kiwi2.jpg" alt=""><div class="t"><h2>Cả nhà yêu con</h2><p>Cảm ơn Kiwi đã mang phép màu đến cho gia đình mình mỗi ngày.</p></div></section>
+<section class="s a"><img src="kiwi1.jpg" alt=""><div class="t"><h2>Cả nhà yêu con</h2><p>Cảm ơn Kiwi đã mang phép màu đến cho gia đình mình mỗi ngày.</p></div></section>
 <section class="s a"><img src="kiwi1.jpg" alt=""><div class="t"><h2>Happy Birthday, Kiwi!</h2><p>Thổi nến, cắt bánh và cùng hát thật to nào!</p></div></section>
 </div>
 <button id="sw" aria-label="Chuyển kiểu trình chiếu" title="Chuyển kiểu trình chiếu"><svg viewBox="0 0 24 24"><path d="M4 8h14l-4-4M20 16H6l4 4"/></svg></button>
@@ -76,7 +76,7 @@ button:focus-visible{outline:3px solid #fff3b8;outline-offset:3px}
 <button id="go"><b>Có một món quà<br>dành cho bé Kiwi</b><span>Chạm để mở quà</span></button>
 <audio id="au" src="happy-birthday.mp3" loop preload="auto"></audio>
 <script>
-const G=document.querySelectorAll('.bg'),$=i=>document.getElementById(i),F=[...document.querySelectorAll('.f')],Q=[...document.querySelectorAll('.s')],au=$('au'),c=$('c'),x=c.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=i=>document.getElementById(i),F=[...document.querySelectorAll('.f')],Q=[...document.querySelectorAll('.s')],au=$('au'),c=$('c'),x=c.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let S=F,i=0,tm,W,H,P=[],B=[];const R=(a,b)=>a+Math.random()*(b-a),col=['#fff3b8','#d5ec7a','#ffb3c7','#8fe8e0','#fff'];
 function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
 addEventListener('resize',size);size();
@@ -93,7 +93,7 @@ B=B.filter(p=>(p.l-=d)>0);for(const p of B){p.w+=110*d;p.u*=.985;p.w*=.985;p.x+=
 x.globalAlpha=1;requestAnimationFrame(draw)}requestAnimationFrame(draw);
 function show(n){const o=i,back=n<i;i=(n+S.length)%S.length;const e=S[i];
 if(o!=i){e.classList.add('snap');e.classList.toggle('out',back);e.offsetWidth;e.classList.remove('snap');S[o].classList.toggle('out',!back);S[o].classList.remove('on')}
-e.classList.remove('out');e.classList.add('on');const k=(i/3|0)%2;G[0].classList.toggle('on',!k);G[1].classList.toggle('on',!!k);
+e.classList.remove('out');e.classList.add('on');
 if(i==0||i==S.length-1)burst();clearTimeout(tm);tm=setTimeout(()=>show(i+1),S==Q?7000:4000)}
 const started=()=>$('go').classList.contains('off');
 let off=false;const B0=document.body.classList;
